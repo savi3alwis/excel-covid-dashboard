@@ -41,7 +41,7 @@ Deaths and cases peaked at different times: deaths in the spring, new cases in J
 
 ## Run it
 
-1. Download `US_COVID-19_Cases_and_Deaths.xlsx` from the [Releases page](ADD-RELEASE-LINK). It is 42 MB, too large to store in the repo.
+1. Download `US_COVID-19_Cases_and_Deaths.xlsx` from the [Releases page](https://github.com/savi3alwis/excel-covid-dashboard/releases/tag/v1.0). It is 42 MB, too large to store in the repo.
 2. Open it in desktop Excel 2019 or Microsoft 365. Use the **Month** slicer on the Dashboard sheet to filter every chart and table. The data and PivotTable sheets are hidden (right-click a tab and choose Unhide to see them).
 
 ## Tech
